@@ -11,6 +11,7 @@ interface QuotationItem {
   rateIncludingGST: number;
   mrp?: number;
   total: number;
+  newProp?: string;
 }
 
 interface Quotation {
